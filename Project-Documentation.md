@@ -1,2 +1,0 @@
-- [Literature and Technology Review (DOCX)](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-Autonomous-Aerial-LoRa-Relay-System-with-Offline-Ground-Control/blob/main/docs/Literature_and_Technology_Review.docx)
-- [Literature and Technology Review (PDF)](https://github.com/CankayaUniversity/ceng-407-408-2026-2027-Autonomous-Aerial-LoRa-Relay-System-with-Offline-Ground-Control/blob/main/docs/Literature_and_Technology_Review.pdf)
