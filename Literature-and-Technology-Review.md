@@ -1,9 +1,19 @@
-**Project:** Portable LoRa Relay Payload with Offline Ground Control and 6-DOF HIL Simulation Platform  
+**Çankaya University** — Faculty of Engineering, Department of Computer Engineering  
+**Course:** CENG 407  , Group 17
+**Project Name:** Portable LoRa Relay Payload with Offline Ground Control and 6-DOF HIL Simulation Platform  
 
-**Course:** CENG 407 – Çankaya University, Group 17  
-**Team:** Yunus Emre ÖZCAN, Doruk Ege İYİCİ, Mustafa KÜÇÜK, Eren CİVİL, Yiğit Alp ÇELİKER, Fırat ŞAHBAZ  
+### Project Team
+| Student ID | Name |
+| :--- | :--- |
+| 202211053 | Yunus Emre ÖZCAN |
+| 202211035 | Doruk Ege İYİCİ |
+| 202211047 | Mustafa KÜÇÜK |
+| 202111081 | Eren CİVİL |
+| 202226021 | Yiğit Alp ÇELİKER |
+| 202326058 | Fırat ŞAHBAZ |
 
-**Supervisor:** Murat SARAN | **Co-Supervisor:** Barbaros PREVEZE
+* **Supervisor:** Murat SARAN  
+* **Co-Supervisor:** Barbaros PREVEZE  
 
 ---
 
