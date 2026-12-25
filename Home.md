@@ -31,4 +31,6 @@ This project builds an offline communication system for areas without cellular, 
 2. [[System Requirements]]
 3. [[System Architecture]]
 4. [[Project Plan]]
+5. [[Appendix]]
+6. [[Project Final Report]]
 
